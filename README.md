@@ -21,7 +21,7 @@ For detailed architecture, workflows, and implementation details, please check o
 - Clone this Repository
 
 ```bash
-https://github.com/Manoj10211021/agri-credit.git
+https://github.com/llsandeep01ll/Krishi-Sahaayak.git
 ```
 
 - Create `.env` file in root directory
